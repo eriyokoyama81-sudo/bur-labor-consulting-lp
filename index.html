@@ -4,13 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>安心と信頼のパートナー｜ビューロ・ネットワーク社会保険労務士事務所</title>
-    <meta name="description" content="従業員10〜30名規模の会社向け、人事労務の不安を解消する社会保険労務士事務所です。給与計算、社会保険手続き、就業規則など幅広くサポート。">
+    <title>安心と信頼のパートナー｜ビューロ・ネットワーク社会保険労務士法人</title>
+    <meta name="description" content="従業員30〜50名規模の会社向け、人が増えて労務が回らなくなった会社を支える社会保険労務士法人です。給与計算、社会保険手続き、就業規則など幅広くサポート。">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=20261212d">
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
@@ -19,11 +19,12 @@
     <header class="header">
         <div class="container header-container">
             <div class="logo">
-                <span class="logo-text">ビューロ・ネットワーク社会保険労務士事務所</span>
+                <span class="logo-text">ビューロ・ネットワーク社会保険労務士法人</span>
             </div>
 
 
             <nav class="nav">
+                <a href="#check">労務チェック</a>
                 <a href="#services">サービス</a>
                 <a href="#reasons">選ばれる理由</a>
                 <a href="#profile">プロフィール</a>
@@ -48,10 +49,11 @@
 
 <!-- スマホ用メニュー -->
 <div id="mobileMenu" class="mobile-menu" hidden>
+  <a href="#check">労務チェック</a>
   <a href="#services">サービス</a>
   <a href="#reasons">選ばれる理由</a>
   <a href="#profile">プロフィール</a>
-　<a href="tel:050-5530-8894">📞 050-5530-8894</a>
+  <a href="tel:050-5530-8894">📞 050-5530-8894</a>
   <a href="#contact" class="btn btn-secondary">お問い合わせ</a>
 </div>
 
@@ -64,14 +66,13 @@
             <div class="container hero-container">
                 <div class="hero-content">
                     <h1 class="hero-title">
-                        <span class="hero-title-sub">従業員10〜30名規模の会社が、<br>
-                            「人事・労務の悩み、誰に相談すればいい？」と</span><br>
-                        <span class="text-highlight hero-title-main">迷わなくなる社労士です</span>
+                        <span class="text-highlight hero-title-main"><span class="nb">人が増えて、</span><span class="nb">労務が回らない。</span></span><br>
+                        <span class="hero-title-sub">その労務、安心して任せてください。</span>
                     </h1>
                     <p class="hero-subtitle">
-                        給与計算・社会保険手続き・就業規則・年金制度まで。<br>
-                        丁寧なヒアリングと分かりやすい説明で、<br>
-                        経営者の不安を一つずつ整理します。
+                        従業員30〜50名、入退社・給与計算・ルールづくりが<br>
+                        追いつかなくなってきた会社へ。<br>
+                        丁寧なヒアリングと分かりやすい説明で、一つずつ整理します。
                     </p>
                     <div class="hero-cta">
                         <a href="https://forms.gle/bNLqc3PXcCCAjvyc7" class="btn btn-secondary btn-lg" target="_blank"
@@ -79,7 +80,8 @@
                             まずは状況を聞かせてください<br>
                             <span class="btn-sub">（初回無料）</span>
                         </a>
-                        <a href="#services" class="btn btn-outline btn-lg">サービス内容を見る</a>
+                        <a href="#check" class="btn btn-outline btn-lg">無料の労務チェック10<br>
+                            <span class="btn-sub">（登録不要・1分）</span></a>
                     </div>
                 </div>
                 <!-- Placeholder for Hero Image (to be generated later) -->
@@ -132,6 +134,26 @@
                 <div class="problems-solution text-center">
                     <p class="solution-text">そのお悩み、<br><span class="text-highlight-lg">一人で抱えなくて大丈夫です。</span></p>
                 </div>
+            </div>
+        </section>
+
+        <!-- 労務チェック10 -->
+        <section class="section section-check" id="check">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Check</span>
+                    <h2 class="section-title">人が増えた会社の労務チェック10</h2>
+                    <div class="section-line"></div>
+                </div>
+                <p class="check-lead">登録不要・1分でできます。<br>「できている」項目にチェックを入れてください。</p>
+                <ol class="check-list" id="checkList"></ol>
+                <div class="check-result" aria-live="polite">
+                    <p class="check-score" id="checkScore">0 / 10 項目</p>
+                    <p class="check-msg" id="checkMsg">当てはまらない項目があっても大丈夫です。どこから手をつけるか、一緒に整理します。</p>
+                    <a href="https://forms.gle/bNLqc3PXcCCAjvyc7" class="btn btn-secondary btn-lg" target="_blank"
+                        rel="noopener noreferrer">チェックの結果を相談する<br><span class="btn-sub">（初回無料）</span></a>
+                </div>
+                <p class="check-note">※2026年12月時点の法令にもとづく一般的な目安です。人数は、就業規則などは事業所ごと、社会保険の会社規模は会社全体で数えます。条件は業種や働き方で異なります。</p>
             </div>
         </section>
 
@@ -364,7 +386,7 @@
     <footer class="footer">
         <div class="container footer-container">
             <div class="footer-logo">
-                <span class="logo-text-white">ビューロ・ネットワーク社会保険労務士事務所</span>
+                <span class="logo-text-white">ビューロ・ネットワーク社会保険労務士法人</span>
             </div>
             <nav class="footer-nav">
                 <a href="#services">サービス</a>
@@ -372,11 +394,12 @@
                 <a href="#profile">プロフィール</a>
                 <a href="#">プライバシーポリシー</a>
             </nav>
-            <p class="copyright">&copy; 2026 Yokoy Labor and Social Security Attorney Office.</p>
+            <p class="copyright">&copy; 2026 ビューロ・ネットワーク社会保険労務士法人</p>
         </div>
     </footer>
 
     <script src="js/script.js"></script>
+    <script src="js/check.js?v=20261212d"></script>
     <script>
         lucide.createIcons();
     </script>
